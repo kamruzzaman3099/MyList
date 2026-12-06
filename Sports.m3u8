@@ -122,6 +122,9 @@ http://seifotv.online:8080/live/seifo22222/vip22222/925.m3u8
 #EXTINF:-1,Alwan Sport 6 HD
 http://seifotv.online:8080/live/seifo22222/vip22222/926.m3u8
 
+#EXTINF:-1  tvg-logo="https://i.postimg.cc/0ykfppN3/20240822-231405.png"group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Star Jalsha HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+
 
 
 
