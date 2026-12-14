@@ -2,128 +2,34 @@
 #EXTINF:-1 tvg-name="ServusTV HD (AT)" tvg-id="ServusTV.at" group-title="International;Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/servustvhd.png",ServusTV HD (AT)
 https://stv-live.akamaized.net/hls/live/2031011/lingeoSTVATwebPri/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx3GZn6T/20240823_024117.png"group-title="𝐒𝐩𝐨𝐫𝐭𝐬",T Sports HD
-https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_hd.png" group-title="India",Colors HD
+https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8
 
-#EXTINF:-1 tvg-id="t.sports" tvg-name="T Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJzpZAcltkRfl83OhkAi9zQDG3nYvrGYXBcNQVslMHGh9_mz0rc43oPBd&s=10" group-title="SLOW Sports",T Sports
-http://103.16.24.4:8083/14.m3u8
+#EXTINF:-1 tvg-logo="https://image.tsports.com/images/mobile_thumbnail/1761718928-1750064430-LIVE.jpg" group-title="Sports",T Sports HD
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
-#EXTINF:-1 tvg-name="Willow HD" group-title="SPORTS",Willow HD
-https://tvsen5.aynaott.com/willowhd/index.m3u8
 
-#EXTINF:-1, tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/0dfe36254353879.Y3JvcCwxNjE0LDEyNjMsODUxLDA.jpg", SAFF FOOTBALL 2026 LIVE
-https://cdn01.medialive.one:2096/GEOSUPERFHD/index.m3u8
+#EXTINF:-1 channel-id="65ea8b928145cb0008509426" tvg-id="65ea8b928145cb0008509426" tvg-chno="2831" tvg-name="UEFA Champions League" tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" group-title="Sports",UEFA Champions League
+https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 
-#EXTINF:-1 tvg-id="ASports.pk" channel-id="ASports.pk" tvg-language="urd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-sports-65a3e1d8fd.png" tvg-country="PK" group-title="Pakistani" tvg-name="A Sports",A Sports
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-2-sk-430a3721ba.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 2 SK",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-2-sk-430a3721ba.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 2 SK",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-3-sk-0f6ba1bda5.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 3 SK",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-4-sk-e97029935f.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 4 SK",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-5-sk-609ac24858.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 5 SK",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-6-sk-7f3a567411.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 6 SK",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-7-sk-177b54a908.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 7 SK",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-8-sk-1d0abb2873.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport 8 SK",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSportSK.sk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-sk-0d5ef8dd23.svg" tvg-country="SK" group-title="Backup" tvg-name="Canal+ Sport SK",Canal+ Sport SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
+#EXTINF:-1 tvg-logo="https://image.tsports.com/images/mobile_thumbnail/1761718928-1750064430-LIVE.jpg" group-title="Sports",T Sports
+http://103.16.24.4:8083/19.m3u8
 
-#EXTINF:-1 tvg-id="beINSportsHD.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports.png" group-title="Sports",beIN Sports HD
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-#EXTINF:-1 tvg-id="custom.bein.sports.1" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_1.png" group-title="Sports",beIN Sports 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-id="beINSports2.intl" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_2.png" group-title="Sports",beIN Sports 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-id="beINSports3.qa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_3.png" group-title="Sports",beIN Sports 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-id="BeINSPORTS4" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_4.png" group-title="Sports",beIN Sports 4
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
-#EXTINF:-1 tvg-id="BeINSPORTS5" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_5.png" group-title="Sports",beIN Sports 5
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
-#EXTINF:-1 tvg-id="beINSports6.qa" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_6.png" group-title="Sports",beIN Sports 6
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78383.ts
-#EXTINF:-1 tvg-id="BeINSPORTS7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_7.png" group-title="Sports",beIN Sports 7
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652316.ts
+#EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://raw.githubusercontent.com/RhqAB/TV/refs/heads/main/Hard/logo_transparent_cb_(1)_prev_ui.png",Willow Cricket HD
+https://p4kp.rjmbts.workers.dev/15521.m3u8
 
-#EXTM3U
-#EXTINF:-1,AR - BEIN SPORTS 1 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/610.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 2 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/611.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 3 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/612.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 4 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/613.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 5 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/614.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 6 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/615.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 7 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/616.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 8 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/617.m3u8
-#EXTINF:-1,AR - BEIN SPORTS 9 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/618.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 1
-http://seifotv.online:8080/live/seifo22222/vip22222/899.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 2
-http://seifotv.online:8080/live/seifo22222/vip22222/900.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 3
-http://seifotv.online:8080/live/seifo22222/vip22222/901.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 4
-http://seifotv.online:8080/live/seifo22222/vip22222/902.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 5
-http://seifotv.online:8080/live/seifo22222/vip22222/903.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 2
-http://seifotv.online:8080/live/seifo22222/vip22222/905.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 3
-http://seifotv.online:8080/live/seifo22222/vip22222/906.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 4
-http://seifotv.online:8080/live/seifo22222/vip22222/907.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 5
-http://seifotv.online:8080/live/seifo22222/vip22222/908.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 6
-http://seifotv.online:8080/live/seifo22222/vip22222/909.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 7
-http://seifotv.online:8080/live/seifo22222/vip22222/910.m3u8
-#EXTINF:-1,AR: BEIN SPORTS PREMIUM 1
-http://seifotv.online:8080/live/seifo22222/vip22222/911.m3u8
-#EXTINF:-1,AR: BEIN SPORTS PREMIUM 2
-http://seifotv.online:8080/live/seifo22222/vip22222/912.m3u8
-#EXTINF:-1,AR: BEIN SPORTS PREMIUM 3
-http://seifotv.online:8080/live/seifo22222/vip22222/913.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 1
-http://seifotv.online:8080/live/seifo22222/vip22222/914.m3u8
-#EXTINF:-1,AR: BEIN SPORTS ENG 2
-http://seifotv.online:8080/live/seifo22222/vip22222/915.m3u8
-#EXTINF:-1,AR: BEIN SPORTS ENG 3
-http://seifotv.online:8080/live/seifo22222/vip22222/916.m3u8
-#EXTINF:-1,AR: BEIN SERIES 2
-http://seifotv.online:8080/live/seifo22222/vip22222/918.m3u8
-#EXTINF:-1,AR: BEIN SPORTS 8
-http://seifotv.online:8080/live/seifo22222/vip22222/919.m3u8
-#EXTINF:-1,Alwan Sport 1 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/921.m3u8
-#EXTINF:-1,Alwan Sport 2 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/922.m3u8
-#EXTINF:-1,Alwan Sport 3 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/923.m3u8
-#EXTINF:-1,Alwan Sport 4 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/924.m3u8
-#EXTINF:-1,Alwan Sport 5 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/925.m3u8
-#EXTINF:-1,Alwan Sport 6 HD
-http://seifotv.online:8080/live/seifo22222/vip22222/926.m3u8
+#EXTINF:-1 group-title="RJM | Cricket", Fox 501 HD
+https://p4kp.rjmbts.workers.dev/24016.m3u8
 
-#EXTINF:-1  tvg-logo="https://i.postimg.cc/0ykfppN3/20240822-231405.png"group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Star Jalsha HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 group-title="RJM | Cricket", Willow HD
+https://p4kp.rjmbts.workers.dev/15521.m3u8
+
+#EXTINF:-1 group-title="RJM | SSP", Star Sports1 HD
+https://p4kp.rjmbts.workers.dev/25121.m3u8
+
+#EXTINF:-1 group-title="RJM | SSP", Star Sports2 HD
+https://p4kp.rjmbts.workers.dev/7455.m3u8
+
 
 
 
